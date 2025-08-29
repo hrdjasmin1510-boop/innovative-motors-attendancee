@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Innovative Motors Attendance</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  <!-- Login Screen -->
+  <div id="login-screen" class="screen active">
+    <img src="logo.png" alt="Company Logo" class="logo">
+    <h2>Innovative Motors Pvt Ltd</h2>
+    <input type="text" id="employee-id" placeholder="Employee ID or Email" />
+    <input type="password" id="password" placeholder="Password" />
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- Dashboard -->
+  <div id="dashboard" class="screen">
+    <h2>Welcome, <span id="employee-name"></span></h2>
+    <button onclick="markAttendance()">📸 Mark Attendance</button>
+    <button onclick="showAttendance()">📝 Attendance Record</button>
+    <button onclick="showPayslip()">💰 Salary & Payslip</button>
+    <button onclick="showProfile()">⚙️ Profile</button>
+  </div>
+
+  <!-- Attendance Record -->
+  <div id="attendance-screen" class="screen">
+    <h2>📅 Attendance Record</h2>
+    <p id="attendance-log"></p>
+    <button onclick="goBack()">⬅ Back</button>
+  </div>
+
+  <!-- Payslip -->
+  <div id="payslip-screen" class="screen">
+    <h2>💰 Salary Payslip</h2>
+    <p id="payslip-details"></p>
+    <button onclick="goBack()">⬅ Back</button>
+  </div>
+
+  <!-- Profile -->
+  <div id="profile-screen" class="screen">
+    <h2>⚙️ Employee Profile</h2>
+    <p>UAN No: <span id="uan"></span></p>
+    <p>ESIC No: <span id="esic"></span></p>
+    <p>Bank: <span id="bank"></span></p>
+    <button onclick="goBack()">⬅ Back</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
